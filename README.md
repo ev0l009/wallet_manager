@@ -1,7 +1,3 @@
-Here's a concise, professional `README.md` that reflects the SRS without overwhelming the reader with implementation details.
-
-README.md
-
 # Wallet Manager
 
 A lightweight, single-user personal finance management application built with Python. Wallet Manager provides a command-line environment for managing financial accounts, recording transactions, monitoring balances, and generating financial reports.

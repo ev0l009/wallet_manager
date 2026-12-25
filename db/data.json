@@ -1,0 +1,23 @@
+{
+    "accounts": {
+        "acc_PQYW2": {
+            "id": "acc_PQYW2",
+            "acc_name": "UBA Bank",
+            "acc_type": "bank",
+            "acc_status": "active",
+            "created_at": "2026-12-24T23:01:18.027818+00:00"
+        }
+    },
+    "transactions": [
+        {
+            "id": "trx_07ldg",
+            "amount": 100000,
+            "transaction_date": "2026-12-10",
+            "transaction_type": "income",
+            "category": null,
+            "desc": "Initial Deposit",
+            "source_acc_id": null,
+            "target_acc_id": "acc_PQYW2"
+        }
+    ]
+}

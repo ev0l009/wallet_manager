@@ -33,7 +33,7 @@ from utils.validators import get_valid_acc_name
 
 
 if TYPE_CHECKING:
-    from services.wallet_engine.engine import WalletEngine
+    from services.engine import WalletEngine
     from models.account import Account
 
 

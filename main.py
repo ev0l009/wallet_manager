@@ -12,7 +12,7 @@ and recorded in the application log.
 
 import sys
 
-from services.wallet_engine import WalletEngine
+from services import WalletEngine
 
 from exceptions.errors import WalletError
 
